@@ -117,10 +117,10 @@ configure_options:
 ```
 
 We have two options here `intel-geos` and `gnu-geos`. Choose the one that
-matches the compiler. 
+matches the compiler.
 
 NOTE: You *must* add the `-geos`. The non-geos module sets do not have the
-modules needed to link to the GEOS build
+modules needed to link to the GEOS build. (See https://github.com/GEOS-ESM/jedi_bundle/pull/37)
 
 ### Path to Build
 
