@@ -106,6 +106,9 @@ discover:
 - GNU on SLES 15:
   `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES15`
 
+Note that these are "close" to GEOSgcm v11.6.0. They were built before that tag was issued. The main change is an alteration
+in the CMake in GMAO_Shared due to a duplicate `eta_echo.x` target (see https://github.com/GEOS-ESM/GMAO_Shared/issues/351).
+
 ### Modules
 
 Next, edit the `configure_options:modules` section to load the appropriate
