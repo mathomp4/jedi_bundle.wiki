@@ -91,6 +91,20 @@ install directory for the right compiler and OS.
 NOTE 2. The `FV3_PRECISION` option is debatable. I think Clem has it set to
 `DOUBLE` but that is sort of speculation
 
+#### Location of GEOS Installations
+
+We have four different installs of GEOSgcm built with spack-stack 1.7 on
+discover:
+
+- Intel on SLES 12:
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17/install-SLES12`
+- Intel on SLES 15:
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17/install-SLES15`
+- GNU on SLES 12:
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES12`
+- GNU on SLES 15:
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES15`
+
 ### Modules
 
 Next, edit the `configure_options:modules` section to load the appropriate
