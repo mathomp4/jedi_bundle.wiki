@@ -88,6 +88,7 @@ configure_options:
 
 NOTE 1. You will need to change `FV3_FORECAST_MODEL_ROOT` to point to your GEOS
 install directory for the right compiler and OS.
+
 NOTE 2. The `FV3_PRECISION` option is debatable. I think Clem has it set to
 `DOUBLE` but that is sort of speculation
 
