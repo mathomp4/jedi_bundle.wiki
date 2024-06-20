@@ -276,8 +276,10 @@ We'll want to build on a compute node as it is faster than a login node and we
 can use a lot more cores. For this example, I'm using a Milan SLES 15 node
 
 ```
-interactive.py -N 1 -t 8:00:00 -A mil ...
+interactive.py -N 1 -t 1:30:00 -A mil ...
 ```
+
+Testing shows a build of `jedi_bundle` takes nearly an hour, so ask for enough time!
 
 ## Build
 
