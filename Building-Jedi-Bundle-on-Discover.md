@@ -72,7 +72,7 @@ clone_options:
 
 ### Configuration Options
 
-### Custom Configure Options
+#### Custom Configure Options
 
 We now have to add our options to the
 `configure_options:custom_configure_options` section. This includes:
@@ -92,7 +92,7 @@ install directory for the right compiler and OS.
 NOTE 2. The `FV3_PRECISION` option is debatable. I think Clem has it set to
 `DOUBLE` but that is sort of speculation
 
-#### Location of GEOS Installations
+##### Location of GEOS Installations
 
 We have four different installs of GEOSgcm v11.6.0 built with spack-stack 1.7 on
 discover:
@@ -108,7 +108,7 @@ discover:
 
 For more details, see [Building GEOSgcm with spack-stack](https://github.com/GEOS-ESM/GEOSgcm/wiki/Building-GEOSgcm-with-spack%E2%80%90stack).
 
-### Modules
+#### Modules
 
 Next, edit the `configure_options:modules` section to load the appropriate
 module set. For our case
@@ -127,7 +127,7 @@ modules needed to link to the GEOS build. (See https://github.com/GEOS-ESM/jedi_
 
 
 
-### Path to Build
+#### Path to Build
 
 Finally, we need to set the path to where we want the jedi-build to occur in
 `configure_options:path_to_build`:
@@ -138,7 +138,7 @@ configure_options:
   path_to_build: /gpfsm/dnb34/mathomp4/JediBundle/jedi-work-Intel-SLES15/geos-build-intel-release
 ```
 
-### Platform
+#### Platform
 
 You also need to make sure the `platform` is set correctly. For SLES 12:
 
@@ -157,7 +157,7 @@ configure_options:
 ```
 
 
-### Number of cores for make
+#### Number of cores for make
 
 We can also set the number of cores used by the `jedi_bundle make` command with
 the `make_options:cores_to_use_for_make` setting:
