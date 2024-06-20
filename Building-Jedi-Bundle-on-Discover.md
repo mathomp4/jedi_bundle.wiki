@@ -174,6 +174,7 @@ cd fv3-jedi
 git checkout feature/no_gfdl_forks_plus_messy_geos
 cd ../fv3-jedi-lm
 git checkout feature/no_gfdl_forks_plus_messy_geos
+cd ..
 ```
 
 ### Update CMakeLists.txt
