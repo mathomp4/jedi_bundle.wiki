@@ -83,7 +83,7 @@ We now have to add our options to the
 
 ```yaml
 configure_options:
-  custom_configure_options: '-DFV3_FORECAST_MODEL=GEOS -DFV3_FORECAST_MODEL_ROOT=/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES15 -DFV3_PRECISION=DOUBLE'
+  custom_configure_options: '-DFV3_FORECAST_MODEL=GEOS -DFV3_FORECAST_MODEL_ROOT=/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-GNU/install-SLES15 -DFV3_PRECISION=DOUBLE'
 ```
 
 NOTE 1. You will need to change `FV3_FORECAST_MODEL_ROOT` to point to your GEOS
