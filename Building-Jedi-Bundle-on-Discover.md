@@ -109,6 +109,8 @@ discover:
 Note that these are "close" to GEOSgcm v11.6.0. They were built before that tag was issued. The main change is an alteration
 in the CMake in GMAO_Shared due to a duplicate `eta_echo.x` target (see https://github.com/GEOS-ESM/GMAO_Shared/issues/351).
 
+For more details, see [Building GEOSgcm with spack-stack](https://github.com/GEOS-ESM/GEOSgcm/wiki/Building-GEOSgcm-with-spack%E2%80%90stack).
+
 ### Modules
 
 Next, edit the `configure_options:modules` section to load the appropriate
