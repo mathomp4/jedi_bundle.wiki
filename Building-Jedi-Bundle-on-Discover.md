@@ -125,6 +125,19 @@ matches the compiler.
 NOTE: You *must* add the `-geos`. The non-geos module sets do not have the
 modules needed to link to the GEOS build. (See https://github.com/GEOS-ESM/jedi_bundle/pull/37)
 
+
+
+### Path to Build
+
+Finally, we need to set the path to where we want the jedi-build to occur in
+`configure_options:path_to_build`:
+
+```yaml
+configure_options:
+...
+  path_to_build: /gpfsm/dnb34/mathomp4/JediBundle/jedi-work-GNU-SLES15/geos-build-gnu-release
+```
+
 ### Platform
 
 You also need to make sure the `platform` is set correctly. For SLES 12:
@@ -143,17 +156,6 @@ configure_options:
   platform: nccs_discover_sles15
 ```
 
-
-### Path to Build
-
-Finally, we need to set the path to where we want the jedi-build to occur in
-`configure_options:path_to_build`:
-
-```yaml
-configure_options:
-...
-  path_to_build: /gpfsm/dnb34/mathomp4/JediBundle/jedi-work-GNU-SLES15/geos-build-gnu-release
-```
 
 ### Number of cores for make
 
