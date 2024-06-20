@@ -206,6 +206,8 @@ In testing with GNU, I identified four CMakeLists.txt in oops and fv3-jedi that
 need changing. In two of them, the main change is turning off any calls to
 `oops_output_json_schema()`.
 
+We also rename the `eta_echo.x` target in gsibec to not collide with the one in GEOSgcm.
+
 The updates are:
 
 ```
@@ -213,6 +215,8 @@ cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/fv3-jedi/src/fv3jedi/CMakeLists.t
 cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/fv3-jedi/src/mains/CMakeLists.txt fv3-jedi/src/mains/CMakeLists.txt
 cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/oops/src/CMakeLists.txt oops/src/CMakeLists.txt
 cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/oops/qg/mains/CMakeLists.txt oops/qg/mains/CMakeLists.txt
+cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/gsibec/test/CMakeLists.txt gsibec/test/CMakeLists.txt
+cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/gsibec/test/mains/CMakeLists.txt gsibec/test/mains/CMakeLists.txt
 ```
 
 
