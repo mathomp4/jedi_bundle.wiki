@@ -27,11 +27,11 @@ module load jedi_bundle/sles15_skylab7
 To generate the `build.yaml` file, we need to make a directory and run
 `jedi_bundle` alone. 
 
-Note for these examples, we'll assume using GNU compilers and running on SLES 15.
+Note for these examples, we'll assume using Intel compilers and running on SLES 15.
 
 ```
-mkdir jedi-work-GNU-SLES15
-cd jedi-work-GNU-SLES15
+mkdir jedi-work-Intel-SLES15
+cd jedi-work-Intel-SLES15
 jedi_bundle
 ```
 
@@ -83,7 +83,7 @@ We now have to add our options to the
 
 ```yaml
 configure_options:
-  custom_configure_options: '-DFV3_FORECAST_MODEL=GEOS -DFV3_FORECAST_MODEL_ROOT=/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-GNU/install-SLES15 -DFV3_PRECISION=DOUBLE'
+  custom_configure_options: '-DFV3_FORECAST_MODEL=GEOS -DFV3_FORECAST_MODEL_ROOT=/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-Intel/install-SLES15 -DFV3_PRECISION=DOUBLE'
 ```
 
 NOTE 1. You will need to change `FV3_FORECAST_MODEL_ROOT` to point to your GEOS
@@ -116,7 +116,7 @@ module set. For our case
 ```yaml
 configure_options:
 ...
-  modules: gnu-geos
+  modules: intel-geos
 ```
 
 We have two options here `intel-geos` and `gnu-geos`. Choose the one that
@@ -135,7 +135,7 @@ Finally, we need to set the path to where we want the jedi-build to occur in
 ```yaml
 configure_options:
 ...
-  path_to_build: /gpfsm/dnb34/mathomp4/JediBundle/jedi-work-GNU-SLES15/geos-build-gnu-release
+  path_to_build: /gpfsm/dnb34/mathomp4/JediBundle/jedi-work-Intel-SLES15/geos-build-intel-release
 ```
 
 ### Platform
@@ -238,7 +238,7 @@ to do this for you.
 
 ### Manually update some subrepo CMake
 
-In testing with GNU, I identified four CMakeLists.txt in oops and fv3-jedi that
+In testing, I identified four CMakeLists.txt in oops and fv3-jedi that
 need changing. In two of them, the main change is turning off any calls to
 `oops_output_json_schema()`.
 
