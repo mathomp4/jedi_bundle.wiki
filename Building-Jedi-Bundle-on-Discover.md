@@ -200,6 +200,13 @@ ecbuild_bundle( PROJECT fv3-jedi-lm   GIT "https://github.com/JCSDA-internal/fv3
 ecbuild_bundle( PROJECT fv3-jedi      GIT "https://github.com/JCSDA-internal/fv3-jedi"             BRANCH feature/no_gfdl_forks_plus_messy_geos        UPDATE          )
 ```
 
+You can run:
+
+```
+cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/CMakeLists.txt CMakeLists.txt
+```
+to do this for you.
+
 ### Manually update some subrepo CMake
 
 In testing with GNU, I identified four CMakeLists.txt in oops and fv3-jedi that
