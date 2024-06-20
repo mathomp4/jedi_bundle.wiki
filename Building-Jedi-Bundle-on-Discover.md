@@ -94,20 +94,17 @@ NOTE 2. The `FV3_PRECISION` option is debatable. I think Clem has it set to
 
 #### Location of GEOS Installations
 
-We have four different installs of GEOSgcm built with spack-stack 1.7 on
+We have four different installs of GEOSgcm v11.6.0 built with spack-stack 1.7 on
 discover:
 
 - Intel on SLES 12:
-  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17/install-SLES12`
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-Intel/install-SLES12`
 - Intel on SLES 15:
-  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17/install-SLES15`
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-Intel/install-SLES15`
 - GNU on SLES 12:
-  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES12`
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-GNU/install-SLES12`
 - GNU on SLES 15:
-  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-JEDITest-2024May28-ss17-GNU/install-SLES15`
-
-Note that these are "close" to GEOSgcm v11.6.0. They were built before that tag was issued. The main change is an alteration
-in the CMake in GMAO_Shared due to a duplicate `eta_echo.x` target (see https://github.com/GEOS-ESM/GMAO_Shared/issues/351).
+  `/discover/nobackup/projects/gmao/SIteam/Models/GEOSgcm-v11.6.0-ss17-GNU/install-SLES15`
 
 For more details, see [Building GEOSgcm with spack-stack](https://github.com/GEOS-ESM/GEOSgcm/wiki/Building-GEOSgcm-with-spack%E2%80%90stack).
 
@@ -208,7 +205,7 @@ In testing with GNU, I identified four CMakeLists.txt in oops and fv3-jedi that
 need changing. In two of them, the main change is turning off any calls to
 `oops_output_json_schema()`.
 
-We also rename the `eta_echo.x` target in gsibec to not collide with the one in GEOSgcm.
+We also rename the `eta_echo.x` target in gsibec to not collide with the one in GEOSgcm (see https://github.com/GEOS-ESM/GMAO_Shared/issues/351 for more details)
 
 The updates are:
 
