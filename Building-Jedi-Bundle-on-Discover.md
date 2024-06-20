@@ -177,6 +177,14 @@ jedi_bundle clone build.yaml
 
 Of course, this *must* be done on a login node with internet access.
 
+NOTE: Sometimes the NCCS route to GitHub can be painfully slow. As such, you might want to set:
+
+```
+export GITFLAGS='--filter=blob:none'
+```
+
+which will default the `git clone` step in `jedi_bundle clone` to uses [blobless clones](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/), which are usually much faster.
+
 ## Update branches in clone
 
 We need to fix up the cloned branches to work with how Clem has
