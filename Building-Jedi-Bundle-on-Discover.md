@@ -203,6 +203,8 @@ cd fv3-jedi
 git checkout feature/no_gfdl_forks_plus_messy_geos
 cd ../fv3-jedi-lm
 git checkout feature/no_gfdl_forks_plus_messy_geos
+cd ../oops
+git checkout feature/no_gfdl_forks_plus_messy_geos
 cd ..
 ```
 
@@ -214,6 +216,8 @@ out the `ecbuild_bundle` line for `fv3` and update the `fv3-jedi` and
 branch:
 
 ```cmake
+ecbuild_bundle( PROJECT fv3-jedi-lm   GIT "https://github.com/JCSDA-internal/oops"                 BRANCH develop        UPDATE          )
+...
 ecbuild_bundle( PROJECT fv3           GIT "https://github.com/JCSDA/GFDL_atmos_cubed_sphere"       BRANCH release-stable UPDATE          )
 ecbuild_bundle( PROJECT fv3-jedi-lm   GIT "https://github.com/JCSDA-internal/fv3-jedi-linearmodel" BRANCH develop        UPDATE          )
 ...
@@ -223,6 +227,8 @@ ecbuild_bundle( PROJECT fv3-jedi      GIT "https://github.com/JCSDA-internal/fv3
 to:
 
 ```cmake
+ecbuild_bundle( PROJECT fv3-jedi-lm   GIT "https://github.com/JCSDA-internal/oops" BRANCH feature/no_gfdl_forks_plus_messy_geos        UPDATE          )
+...
 #ecbuild_bundle( PROJECT fv3           GIT "https://github.com/JCSDA/GFDL_atmos_cubed_sphere"       BRANCH release-stable UPDATE          )
 ecbuild_bundle( PROJECT fv3-jedi-lm   GIT "https://github.com/JCSDA-internal/fv3-jedi-linearmodel" BRANCH feature/no_gfdl_forks_plus_messy_geos        UPDATE          )
 ...
@@ -247,10 +253,6 @@ We also rename the `eta_echo.x` target in gsibec to not collide with the one in 
 The updates are:
 
 ```
-cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/fv3-jedi/src/fv3jedi/CMakeLists.txt fv3-jedi/src/fv3jedi/CMakeLists.txt
-cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/fv3-jedi/src/mains/CMakeLists.txt fv3-jedi/src/mains/CMakeLists.txt
-cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/oops/src/CMakeLists.txt oops/src/CMakeLists.txt
-cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/oops/qg/mains/CMakeLists.txt oops/qg/mains/CMakeLists.txt
 cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/gsibec/test/CMakeLists.txt gsibec/test/CMakeLists.txt
 cp /gpfsm/dnb34/mathomp4/JediBundle/cmakefiles/gsibec/test/mains/CMakeLists.txt gsibec/test/mains/CMakeLists.txt
 ```
